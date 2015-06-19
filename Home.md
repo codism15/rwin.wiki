@@ -7,3 +7,5 @@ Get all the tools in your C:\rwin. Go into folder C:\rwin\ahk-scripts, double cl
 [Fast command line window](Fast-command-line-window)
 
 [Smart Change Directory](Smart Change Directory)
+
+[Moving windows by keyboard](Moving windows by keyboard)
