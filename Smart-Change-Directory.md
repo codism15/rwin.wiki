@@ -18,4 +18,6 @@ If 0 is selected, the current directory will be set to C:\Windows\System32\drive
 
   `cd app tools`
 
-  The current directory is set to C:\Program Files (x86)\Google\google_appengine\tools 
+  The current directory is set to C:\Program Files (x86)\Google\google_appengine\tools
+
+The historic information is stored at %USERPROFILE%\cdhist.txt. It is a text file. You can edit it or delete it if there was a privacy concern during the last session.
