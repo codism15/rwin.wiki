@@ -11,3 +11,5 @@ Alt+F9: Minimize the active window
 Alt+F10: Toggle maximize the active window
 
 Win+Home: Move the current window to 0,0 in primary display.
+
+For Windows 8 users, because of UAC, the script cannot move windows with a higher privilege. However, if you start the script with a elevated privilege, keep in mind that all the programs (example: cmd) started by the script are also running with the elevated privilege.
